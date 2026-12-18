@@ -1,0 +1,25 @@
+Giannopapas et al. (2024) publicaram uma revisão sistemática com metanálise com o objetivo de 
+fornecer estimativas comparativas da circunferência da cintura (CC) e do índice de massa corporal 
+(IMC) de pacientes com esclerose múltipla, bem como investigar possíveis associações entre a CC, 
+o IMC e características demográficas e específicas da doença. Foram incluídos 16 estudos.
+
+Referência:
+  
+Giannopapas V, Stefanou MI, Smyrni V, Kitsos DK, Kosmidou M, Stasi S, Chasiotis AK, 
+Stavrogianni K, Papagiannopoulou G, Tzartos JS, Paraskevas GP, Tsivgoulis G, Giannopoulos S. 
+Waist Circumference and Body Mass Index as Predictors of Disability Progression in Multiple 
+Sclerosis: A Systematic Review and Meta-Analysis. 
+J Clin Med. 2024 Mar 18;13(6):1739. doi: 10.3390/jcm13061739.
+
+Variáveis:
+
+Estudo: nome do estudo
+Year: ano	
+n: tamanho da amostral	
+m1: média da circunferência da cintura	
+sd1: desvio padrão da circunferência da cintura
+m2: média do índice de massa corporal
+sd2: desvio padrão do índice de massa corporal
+Local: local de realização do estudo
+Age: idade média dos participantes
+Female: número de mulheres
